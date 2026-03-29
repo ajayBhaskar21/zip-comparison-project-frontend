@@ -1,0 +1,118 @@
+.history-list {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: var(--space-lg);
+}
+
+.history-list__title {
+  font-size: var(--text-xl);
+  font-weight: 600;
+  margin-bottom: var(--space-lg);
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.history-list__empty {
+  text-align: center;
+  padding: var(--space-2xl);
+  color: var(--text-tertiary);
+  font-size: var(--text-base);
+}
+
+.history-list__items {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.history-list__item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-md) var(--space-lg);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-primary);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  animation: fadeIn 0.3s ease forwards;
+}
+
+.history-list__item:hover {
+  border-color: var(--accent);
+  box-shadow: var(--shadow-glow);
+  transform: translateY(-1px);
+}
+
+.history-list__item-icon {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.history-list__item-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.history-list__item-files {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.history-list__item-files span:not(.history-list__item-arrow) {
+  font-family: var(--font-mono);
+  max-width: 180px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.history-list__item-arrow {
+  color: var(--text-tertiary);
+}
+
+.history-list__item-meta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+}
+
+.history-list__item-stat {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.history-list__item-stat--added { color: var(--color-added); }
+.history-list__item-stat--deleted { color: var(--color-deleted); }
+.history-list__item-stat--modified { color: var(--color-modified); }
+
+.history-list__item-delete {
+  flex-shrink: 0;
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  font-size: var(--text-xs);
+  font-weight: 500;
+  color: var(--text-secondary);
+  border: 1px solid transparent;
+  transition: all var(--transition-fast);
+}
+
+.history-list__item-delete:hover {
+  color: var(--color-deleted);
+  background: var(--color-deleted-muted);
+  border-color: var(--color-deleted);
+}
+
+.history-list__item-time {
+  color: var(--text-tertiary);
+}
