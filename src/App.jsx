@@ -6,6 +6,7 @@ import DiffViewer from './components/DiffViewer/DiffViewer';
 import ComparisonHeader from './components/ComparisonHeader/ComparisonHeader';
 import HistoryList from './components/HistoryList/HistoryList';
 import './App.css';
+import { Analytics } from "@vercel/analytics/react"
 
 export default function App() {
   // Pages: 'upload', 'comparison', 'history'
@@ -128,6 +129,7 @@ export default function App() {
           </div>
         )}
       </main>
+      <Analytics />
     </div>
   );
 }
